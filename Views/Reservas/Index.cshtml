@@ -1,0 +1,92 @@
+@model List<hotelv1.Models.Entities.Reserva>
+@{
+    ViewData["Title"] = "Reservas";
+}
+<div class="container py-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="fw-bold mb-0"><i class="fas fa-calendar-check text-warning me-2"></i>Reservas</h2>
+        <a href="/Reservas/Create" class="btn btn-primary shadow-sm"><i class="fas fa-plus me-1"></i>Nueva Reserva</a>
+    </div>
+    <div class="card shadow-sm border-0 rounded-4">
+        <div class="card-body p-0">
+            <table class="table table-hover align-middle mb-0">
+                <thead class="table-light">
+                    <tr>
+                        <th><i class="fas fa-user"></i> Cliente</th>
+                        <th><i class="fas fa-bed"></i> Habitación</th>
+                        <th><i class="fas fa-sign-in-alt"></i> Entrada</th>
+                        <th><i class="fas fa-sign-out-alt"></i> Salida</th>
+                        <th><i class="fas fa-dollar-sign"></i> Total</th>
+                        <th><i class="fas fa-info-circle"></i> Estado</th>
+                        <th><i class="fas fa-credit-card"></i> Método de Pago</th>
+                        <th class="text-end">Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                @if (Model.Count == 0)
+                {
+                    <tr><td colspan="8" class="text-center text-muted py-4">No hay reservas registradas.</td></tr>
+                }
+                else
+                {
+                    foreach (var reserva in Model)
+                    {
+                        <tr>
+                            <td>@reserva.Cliente?.Nombre</td>
+                            <td>@reserva.Habitacion?.Numero</td>
+                            <td>@reserva.FechaEntrada.ToShortDateString()</td>
+                            <td>@reserva.FechaSalida.ToShortDateString()</td>
+                            <td>
+                                @if (string.Equals(reserva.Estado, "Cancelada", StringComparison.OrdinalIgnoreCase))
+                                {
+                                    <span class="text-muted">-</span>
+                                }
+                                else
+                                {
+                                    @reserva.Total.ToString("C")
+                                }
+                            </td>
+                            <td>
+                                @if (reserva.Estado == "Pagada")
+                                {
+                                    <span class="badge bg-success">@reserva.Estado</span>
+                                }
+                                else if (reserva.Estado == "Pendiente")
+                                {
+                                    <span class="badge bg-warning text-dark">@reserva.Estado</span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-secondary">@reserva.Estado</span>
+                                }
+                            </td>
+                            <td>
+                                @if (string.Equals(reserva.Estado, "Cancelada", StringComparison.OrdinalIgnoreCase))
+                                {
+                                    <span class="text-muted">-</span>
+                                }
+                                else
+                                {
+                                    @reserva.MetodoPago
+                                }
+                            </td>
+                            <td class="text-end">
+                                @if (User.IsInRole("Administrador"))
+                                {
+                                    <a href="/Reservas/Edit/@reserva.ReservaId" class="btn btn-sm btn-outline-warning me-1" title="Editar"><i class="fas fa-edit"></i></a>
+                                    <a href="/Reservas/Delete/@reserva.ReservaId" class="btn btn-sm btn-outline-danger" title="Eliminar"><i class="fas fa-trash-alt"></i></a>
+                                }
+                                else if (User.IsInRole("Recepcionista"))
+                                {
+                                    <a href="/Reservas/Edit/@reserva.ReservaId" class="btn btn-sm btn-success" title="Editar"><i class="fas fa-edit"></i> Editar</a>
+                                }
+                            </td>
+                        </tr>
+                    }
+                }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+@Html.Partial("_Pagination", new { CurrentPage = ViewBag.CurrentPage ?? 1, TotalPages = ViewBag.TotalPages ?? 1, Action = "Index", Controller = "Reservas" })

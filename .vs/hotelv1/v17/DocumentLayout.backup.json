@@ -1,0 +1,966 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\clientes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\clientes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\viewmodels\\reservaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:viewmodels\\reservaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\viewmodels\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:viewmodels\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\viewmodels\\habitacionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:viewmodels\\habitacionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\viewmodels\\facturaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:viewmodels\\facturaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\viewmodels\\empleadoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:viewmodels\\empleadoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\viewmodels\\clienteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:viewmodels\\clienteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\models\\entities\\servicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:models\\entities\\servicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\models\\entities\\reservaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:models\\entities\\reservaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\models\\entities\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:models\\entities\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\models\\entities\\habitacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:models\\entities\\habitacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\models\\entities\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:models\\entities\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\models\\entities\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:models\\entities\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\models\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:models\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\data\\seedusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:data\\seedusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\data\\seedroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:data\\seedroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\data\\seeddemodata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:data\\seeddemodata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\controllers\\servicioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:controllers\\servicioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\controllers\\reservascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:controllers\\reservascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\controllers\\habitacionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:controllers\\habitacionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\controllers\\facturascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:controllers\\facturascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\controllers\\empleadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:controllers\\empleadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\habitaciones\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\habitaciones\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\facturas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\facturas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\habitaciones\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\habitaciones\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\empleados\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\empleados\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\servicios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\servicios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\reservas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\reservas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\shared\\_pagination.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\shared\\_pagination.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\reservas\\facturacreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\reservas\\facturacreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\facturas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\facturas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\reservas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\reservas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\empleados\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\empleados\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\habitaciones\\editestado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\habitaciones\\editestado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\habitaciones\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\habitaciones\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\habitaciones\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\habitaciones\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\habitaciones\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\habitaciones\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\areas\\identity\\pages\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:areas\\identity\\pages\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\servicios\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\servicios\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\facturas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\facturas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\facturas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\facturas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|d:\\desarrollo y arquitectura de software\\avances finales\\copia\\hotelv1-main\\views\\facturas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{34CCE8C1-000E-546A-EECF-8166AE18C23F}|hotelv1.csproj|solutionrelative:views\\facturas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Home\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Dashboard.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Home\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Home\\Dashboard.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T01:38:02.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FacturaViewModel.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\ViewModels\\FacturaViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\FacturaViewModel.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\ViewModels\\FacturaViewModel.cs",
+              "RelativeToolTip": "ViewModels\\FacturaViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:37:42.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmpleadoViewModel.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\ViewModels\\EmpleadoViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\EmpleadoViewModel.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\ViewModels\\EmpleadoViewModel.cs",
+              "RelativeToolTip": "ViewModels\\EmpleadoViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:37:42.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Models\\Entities\\Empleado.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Empleado.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Models\\Entities\\Empleado.cs",
+              "RelativeToolTip": "Models\\Entities\\Empleado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:34:33.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ServiciosController.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Controllers\\ServiciosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ServiciosController.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Controllers\\ServiciosController.cs",
+              "RelativeToolTip": "Controllers\\ServiciosController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T22:57:32.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HabitacionViewModel.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\ViewModels\\HabitacionViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\HabitacionViewModel.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\ViewModels\\HabitacionViewModel.cs",
+              "RelativeToolTip": "ViewModels\\HabitacionViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:07:26.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\ViewModels\\PagedResult.cs",
+              "RelativeDocumentMoniker": "ViewModels\\PagedResult.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\ViewModels\\PagedResult.cs",
+              "RelativeToolTip": "ViewModels\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:44:54.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReservaViewModel.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\ViewModels\\ReservaViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ReservaViewModel.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\ViewModels\\ReservaViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ReservaViewModel.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T22:26:05.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Clientes\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Clientes\\Create.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Clientes\\Create.cshtml",
+              "RelativeToolTip": "Views\\Clientes\\Create.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAtwDkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T23:20:30.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Factura.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Models\\Entities\\Factura.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Factura.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Models\\Entities\\Factura.cs",
+              "RelativeToolTip": "Models\\Entities\\Factura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:34:57.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Habitacion.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Models\\Entities\\Habitacion.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Habitacion.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Models\\Entities\\Habitacion.cs",
+              "RelativeToolTip": "Models\\Entities\\Habitacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:34:58.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Reserva.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Models\\Entities\\Reserva.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Reserva.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Models\\Entities\\Reserva.cs",
+              "RelativeToolTip": "Models\\Entities\\Reserva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:35:01.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReservaServicio.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Models\\Entities\\ReservaServicio.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\ReservaServicio.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Models\\Entities\\ReservaServicio.cs",
+              "RelativeToolTip": "Models\\Entities\\ReservaServicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:35:02.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T20:58:31.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SeedDemoData.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Data\\SeedDemoData.cs",
+              "RelativeDocumentMoniker": "Data\\SeedDemoData.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Data\\SeedDemoData.cs",
+              "RelativeToolTip": "Data\\SeedDemoData.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwEIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T20:58:15.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClienteViewModel.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\ViewModels\\ClienteViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ClienteViewModel.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\ViewModels\\ClienteViewModel.cs",
+              "RelativeToolTip": "ViewModels\\ClienteViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T23:20:22.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Servicio.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Models\\Entities\\Servicio.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Servicio.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Models\\Entities\\Servicio.cs",
+              "RelativeToolTip": "Models\\Entities\\Servicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:35:03.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SeedRoles.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Data\\SeedRoles.cs",
+              "RelativeDocumentMoniker": "Data\\SeedRoles.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Data\\SeedRoles.cs",
+              "RelativeToolTip": "Data\\SeedRoles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T20:58:25.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SeedUsers.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Data\\SeedUsers.cs",
+              "RelativeDocumentMoniker": "Data\\SeedUsers.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Data\\SeedUsers.cs",
+              "RelativeToolTip": "Data\\SeedUsers.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T20:58:28.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Models\\Entities\\Cliente.cs",
+              "RelativeDocumentMoniker": "Models\\Entities\\Cliente.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Models\\Entities\\Cliente.cs",
+              "RelativeToolTip": "Models\\Entities\\Cliente.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T21:21:15.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ReservasController.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Controllers\\ReservasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReservasController.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Controllers\\ReservasController.cs",
+              "RelativeToolTip": "Controllers\\ReservasController.cs",
+              "ViewState": "AgIAAHkBAAAAAAAAAAAswIQBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T21:49:29.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HabitacionesController.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Controllers\\HabitacionesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HabitacionesController.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Controllers\\HabitacionesController.cs",
+              "RelativeToolTip": "Controllers\\HabitacionesController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAIwG8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T21:21:52.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FacturasController.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Controllers\\FacturasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FacturasController.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Controllers\\FacturasController.cs",
+              "RelativeToolTip": "Controllers\\FacturasController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAuwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T21:21:45.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EmpleadosController.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Controllers\\EmpleadosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmpleadosController.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Controllers\\EmpleadosController.cs",
+              "RelativeToolTip": "Controllers\\EmpleadosController.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAYwDYAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T21:21:32.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ClientesController.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAmwC0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T22:57:28.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T21:21:27.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Habitaciones\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Habitaciones\\Index.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Habitaciones\\Index.cshtml",
+              "RelativeToolTip": "Views\\Habitaciones\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T20:58:55.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Facturas\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Facturas\\Index.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Facturas\\Index.cshtml",
+              "RelativeToolTip": "Views\\Facturas\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAACZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T20:58:50.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Habitaciones\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Habitaciones\\Create.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Habitaciones\\Create.cshtml",
+              "RelativeToolTip": "Views\\Habitaciones\\Create.cshtml",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAAAIoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T20:58:52.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Clientes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Clientes\\Index.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Clientes\\Index.cshtml",
+              "RelativeToolTip": "Views\\Clientes\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T00:38:48.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Empleados\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Empleados\\Index.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Empleados\\Index.cshtml",
+              "RelativeToolTip": "Views\\Empleados\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAQwD4AAACaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T00:39:09.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Servicios\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Servicios\\Index.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Servicios\\Index.cshtml",
+              "RelativeToolTip": "Views\\Servicios\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T00:40:50.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Reservas\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reservas\\Index.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Reservas\\Index.cshtml",
+              "RelativeToolTip": "Views\\Reservas\\Index.cshtml",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAQwFsAAACdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T22:22:37.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_Pagination.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Shared\\_Pagination.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Pagination.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Shared\\_Pagination.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Pagination.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T00:34:57.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Reservas\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reservas\\Create.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Reservas\\Create.cshtml",
+              "RelativeToolTip": "Views\\Reservas\\Create.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T23:08:53.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FacturaCreate.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Reservas\\FacturaCreate.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reservas\\FacturaCreate.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Reservas\\FacturaCreate.cshtml",
+              "RelativeToolTip": "Views\\Reservas\\FacturaCreate.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T22:47:57.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T00:00:53.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Facturas\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Facturas\\Create.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Facturas\\Create.cshtml",
+              "RelativeToolTip": "Views\\Facturas\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T20:58:43.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T21:01:48.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:01:46.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Empleados\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Empleados\\Create.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Empleados\\Create.cshtml",
+              "RelativeToolTip": "Views\\Empleados\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T23:40:28.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T21:22:00.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAAAEQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T20:59:00.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Habitaciones\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Habitaciones\\Edit.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Habitaciones\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Habitaciones\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T20:58:54.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Habitaciones\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Habitaciones\\Details.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Habitaciones\\Details.cshtml",
+              "RelativeToolTip": "Views\\Habitaciones\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T20:58:53.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Habitaciones\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Habitaciones\\Delete.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Habitaciones\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Habitaciones\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T20:58:52.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "EditEstado.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Habitaciones\\EditEstado.cshtml",
+              "RelativeDocumentMoniker": "Views\\Habitaciones\\EditEstado.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Habitaciones\\EditEstado.cshtml",
+              "RelativeToolTip": "Views\\Habitaciones\\EditEstado.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T20:58:55.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T21:18:25.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T21:18:08.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T21:01:45.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T21:11:03.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Servicios\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Servicios\\Delete.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Servicios\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Servicios\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T21:01:37.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-01T20:59:10.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T21:01:46.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Facturas\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Facturas\\Details.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Facturas\\Details.cshtml",
+              "RelativeToolTip": "Views\\Facturas\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T20:58:50.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Facturas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Facturas\\Edit.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Facturas\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Facturas\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T20:58:49.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Facturas\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Facturas\\Delete.cshtml",
+              "ToolTip": "D:\\Desarrollo y Arquitectura de Software\\avances finales\\Copia\\hotelv1-main\\Views\\Facturas\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Facturas\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T20:58:49.103Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

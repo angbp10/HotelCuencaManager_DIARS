@@ -1,0 +1,142 @@
+@model hotelv1.ViewModels.HabitacionViewModel
+@{
+    ViewData["Title"] = "Nueva Habitación";
+}
+<div class="row justify-content-center mt-4">
+    <div class="col-md-8 col-lg-6">
+        <div class="card shadow-lg border-0">
+            <div class="card-header bg-primary text-white text-center">
+                <h3 class="mb-0"><i class="fas fa-bed me-2"></i>Nueva Habitación</h3>
+            </div>
+            <div class="card-body p-4">
+                <form asp-action="Create" method="post" autocomplete="off" enctype="multipart/form-data">
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+                    <div class="mb-3">
+                        <label asp-for="Numero" class="form-label fw-semibold"><i class="fas fa-hashtag me-1"></i>Número</label>
+                        <input asp-for="Numero" class="form-control form-control-lg" placeholder="Ej: 101" />
+                        <span asp-validation-for="Numero" class="text-danger"></span>
+                    </div>
+                    <div class="mb-3">
+                        <label asp-for="Tipo" class="form-label fw-semibold"><i class="fas fa-door-open me-1"></i>Tipo</label>
+                        <select asp-for="Tipo" class="form-control form-control-lg" asp-items="@(new SelectList(Model.TiposDisponibles))">
+                            <option value="">Seleccione un tipo</option>
+                        </select>
+                        <span asp-validation-for="Tipo" class="text-danger"></span>
+                    </div>
+                    <div class="mb-3">
+                        <label asp-for="PrecioPorNoche" class="form-label fw-semibold"><i class="fas fa-dollar-sign me-1"></i>Precio por Noche</label>
+                        <input asp-for="PrecioPorNoche" class="form-control form-control-lg" placeholder="Ej: 1200.00" />
+                        <span asp-validation-for="PrecioPorNoche" class="text-danger"></span>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input asp-for="Disponible" class="form-check-input" id="Disponible" />
+                        <label asp-for="Disponible" class="form-check-label fw-semibold" for="Disponible"><i class="fas fa-check-circle me-1"></i>Disponible</label>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input asp-for="Ocupada" class="form-check-input" id="Ocupada" />
+                        <label asp-for="Ocupada" class="form-check-label fw-semibold" for="Ocupada"><i class="fas fa-user-lock me-1"></i>Ocupada</label>
+                    </div>
+                    <div class="mb-3">
+                        <label asp-for="Descripcion" class="form-label fw-semibold"><i class="fas fa-align-left me-1"></i>Descripción</label>
+                        <input asp-for="Descripcion" class="form-control form-control-lg" placeholder="Descripción breve de la habitación" />
+                        <span asp-validation-for="Descripcion" class="text-danger"></span>
+                    </div>
+                    <div class="mb-3" id="observacionEstadoDiv">
+                        <label asp-for="ObservacionEstado" class="form-label fw-semibold"><i class="fas fa-info-circle me-1"></i>Observación de Estado</label>
+                        <input asp-for="ObservacionEstado" class="form-control form-control-lg" placeholder="Ej: En mantenimiento, falta limpieza, etc." />
+                        <span asp-validation-for="ObservacionEstado" class="text-danger"></span>
+                    </div>
+                    <div class="mb-3">
+                        <label asp-for="FotoUrl" class="form-label fw-semibold"><i class="fas fa-image me-1"></i>Foto</label>
+                        <div class="input-group">
+                            <input type="text" asp-for="FotoUrl" class="form-control form-control-lg" placeholder="Nombre de archivo de la foto" readonly id="FotoUrlInput" />
+                            <button type="button" class="btn btn-outline-secondary" id="btnSelectFoto"><i class="fas fa-folder-open"></i> Seleccionar archivo</button>
+                        </div>
+                        <input type="file" id="fileInput" name="FotoFile" style="display:none" accept="image/*" />
+                        <div class="mt-2">
+                            <img id="previewImg" src="#" alt="Vista previa" style="max-width: 100%; max-height: 200px; display: none; border: 1px solid #ccc; border-radius: 8px;" onerror="this.style.display='none'; document.getElementById('noPreviewText').style.display='inline';" />
+                            <span id="noPreviewText" class="text-muted" style="display:none">Sin previsualización</span>
+                        </div>
+                        <span asp-validation-for="FotoUrl" class="text-danger"></span>
+                    </div>
+
+                    <div class="d-flex justify-content-between mt-4">
+                        <button type="submit" class="btn btn-success btn-lg px-4"><i class="fas fa-save me-2"></i>Guardar</button>
+                        <a href="/Habitaciones" class="btn btn-secondary btn-lg px-4"><i class="fas fa-times me-2"></i>Cancelar</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        (function () {
+            // Elementos
+            var btnSelectFoto = document.getElementById('btnSelectFoto');
+            var fileInput = document.getElementById('fileInput');
+            var fotoUrlInput = document.getElementById('FotoUrlInput');
+            var previewImg = document.getElementById('previewImg');
+            var noPreviewText = document.getElementById('noPreviewText');
+
+            var disponible = document.getElementById('Disponible');
+            var ocupada = document.getElementById('Ocupada');
+            var obsDiv = document.getElementById('observacionEstadoDiv');
+
+            // Selección de archivo y vista previa
+            if (btnSelectFoto && fileInput) {
+                btnSelectFoto.addEventListener('click', function () {
+                    fileInput.click();
+                });
+
+                fileInput.addEventListener('change', function (e) {
+                    if (e.target.files.length > 0) {
+                        fotoUrlInput.value = e.target.files[0].name;
+                        var reader = new FileReader();
+                        reader.onload = function (ev) {
+                            previewImg.src = ev.target.result;
+                            previewImg.style.display = 'block';
+                            noPreviewText.style.display = 'none';
+                        };
+                        reader.readAsDataURL(e.target.files[0]);
+                    }
+                });
+            }
+
+            // Mostrar/ocultar Observación de Estado según Disponible
+            function toggleObservacionEstado() {
+                if (!disponible) return;
+                if (disponible.checked) {
+                    obsDiv.style.display = 'none';
+                } else {
+                    obsDiv.style.display = 'block';
+                }
+            }
+
+            // Sincronizar Disponibilidad -> Ocupada (si NO disponible => ocupar y deshabilitar)
+            function syncOcupada() {
+                if (!disponible || !ocupada) return;
+                if (!disponible.checked) {
+                    ocupada.checked = true;
+                    ocupada.disabled = true;
+                } else {
+                    ocupada.disabled = false;
+                }
+            }
+
+            // Inicialización y eventos
+            document.addEventListener('DOMContentLoaded', function () {
+                toggleObservacionEstado();
+                syncOcupada();
+
+                if (disponible) {
+                    disponible.addEventListener('change', function () {
+                        toggleObservacionEstado();
+                        syncOcupada();
+                    });
+                }
+            });
+        })();
+    </script>
+}

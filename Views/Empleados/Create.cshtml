@@ -1,0 +1,76 @@
+@model hotelv1.ViewModels.EmpleadoViewModel
+@{
+    ViewData["Title"] = "Nuevo Empleado";
+}
+<div class="container py-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-lg border-0 rounded-4">
+                <div class="card-body p-5">
+                    <h2 class="mb-4 fw-bold text-info"><i class="fas fa-user-tie me-2"></i>Nuevo Empleado</h2>
+                    <form asp-action="Create" method="post" autocomplete="off">
+                        <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label asp-for="Nombre" class="form-label fw-semibold"></label>
+                                <input asp-for="Nombre" class="form-control form-control-lg" placeholder="Nombre" />
+                                <span asp-validation-for="Nombre" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="Apellido" class="form-label fw-semibold"></label>
+                                <input asp-for="Apellido" class="form-control form-control-lg" placeholder="Apellido" />
+                                <span asp-validation-for="Apellido" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="Puesto" class="form-label fw-semibold"></label>
+                                <select asp-for="Puesto" class="form-select form-select-lg">
+                                    <option value="">Seleccione un puesto</option>
+                                    <option value="Recepcionista">Recepcionista</option>
+                                    <option value="Mantenimiento">Mantenimiento</option>
+                                    <option value="Gerente">Gerente</option>
+                                    <option value="Administrador">Administrador</option>
+                                </select>
+                                <span asp-validation-for="Puesto" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="Telefono" class="form-label fw-semibold"></label>
+                                <input asp-for="Telefono" class="form-control form-control-lg" placeholder="Teléfono" />
+                                <span asp-validation-for="Telefono" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="Email" class="form-label fw-semibold"></label>
+                                <input asp-for="Email" class="form-control form-control-lg" placeholder="Email" />
+                                <span asp-validation-for="Email" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="FechaContratacion" class="form-label fw-semibold">Fecha de contratación</label>
+                                <input asp-for="FechaContratacion" class="form-control form-control-lg" type="date" min="2023-01-01" max="2028-12-31" />
+                                <span asp-validation-for="FechaContratacion" class="text-danger small"></span>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check form-switch mt-2">
+                                    <input asp-for="Activo" class="form-check-input" type="checkbox" role="switch" id="activoSwitch" />
+                                    <label asp-for="Activo" class="form-check-label" for="activoSwitch">Activo</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="Password" class="form-label fw-semibold"></label>
+                                <input asp-for="Password" class="form-control form-control-lg" type="password" placeholder="Contraseña" autocomplete="new-password" />
+                                <span asp-validation-for="Password" class="text-danger small"></span>
+                            </div>
+                            <div class="col-md-6">
+                                <label asp-for="ConfirmPassword" class="form-label fw-semibold"></label>
+                                <input asp-for="ConfirmPassword" class="form-control form-control-lg" type="password" placeholder="Confirmar contraseña" autocomplete="new-password" />
+                                <span asp-validation-for="ConfirmPassword" class="text-danger small"></span>
+                            </div>
+                        </div>
+                        <div class="mt-4 d-flex justify-content-end gap-2">
+                            <button type="submit" class="btn btn-success btn-lg px-4"><i class="fas fa-save me-2"></i>Guardar</button>
+                            <a href="/Empleados" class="btn btn-secondary btn-lg px-4"><i class="fas fa-times me-2"></i>Cancelar</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

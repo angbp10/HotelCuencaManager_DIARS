@@ -1,0 +1,27 @@
+﻿@model dynamic
+@{
+    int current = (int)Model.CurrentPage;
+    int total = (int)Model.TotalPages;
+    string action = Model.Action ?? ViewContext.RouteData.Values["action"]?.ToString();
+    string controller = Model.Controller ?? ViewContext.RouteData.Values["controller"]?.ToString();
+}
+
+@if (total > 1)
+{
+    <nav aria-label="Paginación">
+        <ul class="pagination justify-content-center">
+            <li class="page-item @(current == 1 ? "disabled" : "")">
+                <a class="page-link" href="@Url.Action(action, controller, new { page = current - 1 })" aria-label="Anterior">«</a>
+            </li>
+            @for (int i = 1; i <= total; i++)
+            {
+                <li class="page-item @(i == current ? "active" : "")">
+                    <a class="page-link" href="@Url.Action(action, controller, new { page = i })">@i</a>
+                </li>
+            }
+            <li class="page-item @(current == total ? "disabled" : "")">
+                <a class="page-link" href="@Url.Action(action, controller, new { page = current + 1 })" aria-label="Siguiente">»</a>
+            </li>
+        </ul>
+    </nav>
+}

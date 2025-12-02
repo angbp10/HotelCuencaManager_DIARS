@@ -1,0 +1,72 @@
+@{
+    var reservasSelect = ViewBag.Reservas as List<SelectListItem> ?? new List<SelectListItem>();
+}
+<form asp-action="FacturaCreate" method="post" novalidate>
+    <div class="form-group">
+        <label for="ReservaId">Reserva</label>
+        <select id="ReservaId" name="ReservaId" class="form-control">
+            <option value="">Seleccione una reserva</option>
+            @foreach (var item in reservasSelect)
+            {
+                <option value="@item.Value">@item.Text</option>
+            }
+        </select>
+    </div>
+
+    <div class="form-group mt-3">
+        <label for="FechaEmisionDisplay">Fecha de Emisión</label>
+        <!-- visible pero no editable -->
+        <input id="FechaEmisionDisplay" class="form-control" value="@DateTime.Today.ToString("yyyy-MM-dd")" disabled />
+        <!-- opcional: hidden para que el cliente envíe el valor, aunque el servidor ignorará y usará DateTime.Now -->
+        <input type="hidden" name="FechaEmision" value="@DateTime.Today.ToString("yyyy-MM-dd")" />
+    </div>
+
+    <div class="form-group mt-3">
+        <label for="Monto">Monto Total</label>
+        <input id="MontoDisplay" class="form-control" placeholder="Monto total de la factura" disabled />
+        <input id="Monto" name="Monto" type="hidden" />
+    </div>
+
+    <div class="form-group mt-3">
+        <label for="Detalle">Detalle</label>
+        <textarea id="Detalle" name="Detalle" class="form-control" rows="3"></textarea>
+    </div>
+
+    <div class="mt-3">
+        <button type="submit" class="btn btn-success">Guardar</button>
+        <a asp-action="FacturaIndex" class="btn btn-secondary">Cancelar</a>
+    </div>
+</form>
+
+@section Scripts {
+    <script>
+        (function () {
+            // actualizar monto al seleccionar reserva (si ya tienes lógica similar)
+            var sel = document.getElementById('ReservaId');
+            var montoHidden = document.getElementById('Monto');
+            var montoDisplay = document.getElementById('MontoDisplay');
+
+            function parseMontoFromOptionText(text) {
+                var m = /S\/\s*([0-9\.,]+)/.exec(text);
+                if (!m) return '';
+                return m[1].replace(',', '.');
+            }
+            function formatCurrency(value) {
+                if (!value) return '';
+                var n = parseFloat(value);
+                if (isNaN(n)) return '';
+                return 'S/ ' + n.toFixed(2);
+            }
+
+            function updateMonto() {
+                var opt = sel.options[sel.selectedIndex];
+                var parsed = opt && opt.text ? parseMontoFromOptionText(opt.text) : '';
+                montoHidden.value = parsed || '';
+                montoDisplay.value = formatCurrency(parsed || '');
+            }
+
+            sel && sel.addEventListener('change', updateMonto);
+            document.addEventListener('DOMContentLoaded', updateMonto);
+        })();
+    </script>
+}

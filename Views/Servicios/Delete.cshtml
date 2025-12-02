@@ -1,0 +1,31 @@
+@model hotelv1.Models.Entities.Servicio
+@{
+    ViewData["Title"] = "Eliminar Servicio";
+}
+<div class="row justify-content-center mt-4">
+    <div class="col-md-8 col-lg-6">
+        <div class="card shadow-lg border-0">
+            <div class="card-header bg-danger text-white text-center">
+                <h3 class="mb-0"><i class="fas fa-trash-alt me-2"></i>Eliminar Servicio</h3>
+            </div>
+            <div class="card-body p-4">
+                <div class="alert alert-danger">¿Estás seguro que deseas eliminar este servicio?</div>
+                <dl class="row">
+                    <dt class="col-sm-4">Nombre</dt>
+                    <dd class="col-sm-8">@Model.Nombre</dd>
+                    <dt class="col-sm-4">Descripción</dt>
+                    <dd class="col-sm-8">@Model.Descripcion</dd>
+                    <dt class="col-sm-4">Precio</dt>
+                    <dd class="col-sm-8">@Model.Precio.ToString("C")</dd>
+                </dl>
+                <form asp-action="Delete" method="post">
+                    <input type="hidden" asp-for="ServicioId" />
+                    <div class="d-flex justify-content-between mt-4">
+                        <button type="submit" class="btn btn-danger btn-lg px-4"><i class="fas fa-trash-alt me-2"></i>Eliminar</button>
+                        <a href="/Servicios" class="btn btn-secondary btn-lg px-4"><i class="fas fa-times me-2"></i>Cancelar</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
